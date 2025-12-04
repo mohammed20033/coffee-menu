@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #1a1a1a; /* Dark charcoal background */
+    color: #e0e0e0; /* Light grey for general text */
+    line-height: 1.6;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.menu-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #282828; /* Slightly lighter dark for content area */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    padding: 30px;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 50px;
+    border-bottom: 2px solid #b8860b; /* Gold accent line */
+    padding-bottom: 20px;
+}
+
+.menu-header h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 3.5em;
+    color: #ffd700; /* Gold color for main title */
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+.menu-header p {
+    font-size: 1.2em;
+    color: #cccccc; /* Lighter grey for subtitle */
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.menu-category {
+    margin-bottom: 40px;
+    border-bottom: 1px dashed #555;
+    padding-bottom: 20px;
+}
+
+.menu-category:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.menu-category h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 2.2em;
+    color: #b8860b; /* Bronze gold for category titles */
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.menu-category h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #ffd700;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 15px 0;
+    border-bottom: 1px dotted #444;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item h3 {
+    font-family: 'Merriweather', serif;
+    font-size: 1.5em;
+    color: #f5f5dc; /* Cream color for item names */
+    margin: 0;
+    flex-grow: 1;
+}
+
+.menu-item p {
+    font-size: 0.95em;
+    color: #a0a0a0; /* Darker grey for descriptions */
+    margin: 0 20px;
+    flex-grow: 2;
+    text-align: left;
+}
+
+.menu-item .price {
+    font-family: 'Merriweather', serif;
+    font-size: 1.4em;
+    color: #ffd700; /* Gold for prices */
+    font-weight: bold;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.menu-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid #b8860b; /* Gold accent line */
+    color: #a0a0a0;
+    font-size: 0.9em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .menu-container {
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .menu-header h1 {
+        font-size: 2.5em;
+    }
+
+    .menu-category h2 {
+        font-size: 1.8em;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-item p {
+        margin: 5px 0;
+    }
+
+    .menu-item .price {
+        align-self: flex-end;
+        margin-top: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .menu-header h1 {
+        font-size: 2em;
+    }
+
+    .menu-header p {
+        font-size: 1em;
+    }
+
+    .menu-category h2 {
+        font-size: 1.5em;
+    }
+
+    .menu-item h3 {
+        font-size: 1.2em;
+    }
+
+    .menu-item .price {
+        font-size: 1.2em;
+    }
+}
