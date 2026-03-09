@@ -1,0 +1,21 @@
+{
+  "name": "coffee-menu-tests",
+  "version": "1.0.0",
+  "description": "Comprehensive test suite for Coffee Mart Menu",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:html": "node --test tests/html-validation.test.js",
+    "test:seo": "node --test tests/seo-validation.test.js",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:all": "npm run test && npm run test:e2e",
+    "test:watch": "node --test --watch tests/*.test.js"
+  },
+  "keywords": ["coffee", "menu", "testing", "playwright", "html-validation"],
+  "author": "Coffee Mart",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
